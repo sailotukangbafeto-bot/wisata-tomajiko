@@ -1,0 +1,283 @@
+
+.guestbook-page {
+  min-height: 100vh;
+  background: #f1f7f7;
+  color: #123e50;
+  font-family: Arial, sans-serif;
+  padding-bottom: 40px;
+}
+
+.guestbook-header {
+  min-height: 75px;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 7%;
+  box-shadow: 0 2px 12px rgba(0,0,0,.06);
+}
+
+.guestbook-back {
+  border: none;
+  background: transparent;
+  color: #16485b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.guestbook-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e69a30;
+}
+
+.guestbook-brand strong {
+  display: block;
+  color: #153e50;
+  letter-spacing: 1.5px;
+  font-size: 14px;
+}
+
+.guestbook-brand small {
+  display: block;
+  color: #8294a0;
+  font-size: 9px;
+  margin-top: 5px;
+  letter-spacing: 1px;
+}
+
+.guestbook-container {
+  width: min(92%, 540px);
+  margin: 45px auto;
+  background: white;
+  border-radius: 18px;
+  padding: 35px;
+  box-shadow: 0 15px 45px rgba(16, 56, 70, .09);
+}
+
+.guestbook-icon {
+  width: 65px;
+  height: 65px;
+  background: #fff2df;
+  color: #e99b31;
+  border-radius: 16px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 18px;
+}
+
+.guestbook-label {
+  display: block;
+  text-align: center;
+  color: #e59427;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.guestbook-container h1 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.guestbook-description {
+  text-align: center;
+  color: #82909b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.guestbook-field {
+  margin-bottom: 21px;
+}
+
+.guestbook-field label {
+  display: block;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 9px;
+}
+
+.guestbook-field input,
+.gender-row input {
+  width: 100%;
+  box-sizing: border-box;
+  min-height: 49px;
+  padding: 13px 14px;
+  border: 1px solid #dce5e9;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+  background: #fcfdfd;
+  color: #153e50;
+}
+
+.guestbook-field input:focus,
+.gender-row input:focus {
+  border-color: #e99b31;
+  box-shadow: 0 0 0 3px rgba(233,155,49,.12);
+}
+
+.guestbook-input-icon {
+  position: relative;
+}
+
+.guestbook-input-icon svg {
+  position: absolute;
+  left: 14px;
+  top: 15px;
+  color: #d9912d;
+}
+
+.guestbook-input-icon input {
+  padding-left: 43px;
+}
+
+.guestbook-gender {
+  background: #f5f9f9;
+  border-radius: 12px;
+  padding: 18px;
+  margin: 25px 0;
+}
+
+.guestbook-gender h3 {
+  font-size: 14px;
+  margin: 0 0 18px;
+}
+
+.gender-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 14px;
+}
+
+.gender-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 120px;
+}
+
+.gender-title svg {
+  color: #e99b31;
+}
+
+.gender-row input {
+  max-width: 115px;
+  background: white;
+}
+
+.guestbook-total {
+  border-top: 1px solid #dce5e9;
+  padding-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.guestbook-total strong {
+  color: #d88b25;
+}
+
+.guestbook-submit {
+  width: 100%;
+  min-height: 54px;
+  border: none;
+  border-radius: 9px;
+  background: #e99b31;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.guestbook-submit:hover {
+  background: #d98820;
+  transform: translateY(-2px);
+}
+
+.guestbook-submit:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.guestbook-message {
+  padding: 13px;
+  margin-bottom: 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.guestbook-message.success {
+  background: #e6f7ed;
+  color: #187545;
+}
+
+.guestbook-message.error {
+  background: #fff0ef;
+  color: #b43a35;
+}
+
+.guestbook-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  color: #8797a0;
+  font-size: 11px;
+  margin-top: 27px;
+}
+
+.guestbook-spinner {
+  animation: guestbook-spin 1s linear infinite;
+}
+
+@keyframes guestbook-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 600px) {
+  .guestbook-header {
+    padding: 14px 5%;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .guestbook-container {
+    width: auto;
+    margin: 22px 13px;
+    padding: 25px 19px;
+  }
+
+  .guestbook-container h1 {
+    font-size: 27px;
+  }
+
+  .guestbook-description {
+    font-size: 13px;
+  }
+
+  .gender-title {
+    min-width: 110px;
+  }
+}
