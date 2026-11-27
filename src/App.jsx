@@ -74,7 +74,10 @@ const features = [
 ];
 
 function App() {
-  const [showGuestbook, setShowGuestbook] = useState(false);
+ const [showGuestbook, setShowGuestbook] = useState(() => {
+  const params = new URLSearchParams(window.location.search);
+  return params.get('form') === 'bukutamu';
+});
   const [menuOpen, setMenuOpen] = useState(false);
   const [showAdmin, setShowAdmin] = useState(false);
 
