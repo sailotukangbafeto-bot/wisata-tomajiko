@@ -1,10 +1,29 @@
+import { tomajikoImages } from './tomajikoImages';
 import AdminPanel from './AdminPanel';
 import BukuTamu from './BukuTamu';
+import {
+  FaWhatsapp,
+  FaFacebookF,
+  FaYoutube,
+  FaUser
+} from 'react-icons/fa';
 import { useState } from 'react';
 import './App.css';
 import {
-  MapPin, Waves, Tent, ArrowRight, Menu,
-  Utensils, BedDouble, Car, ChevronRight, X
+  MapPin,
+  Waves,
+  Tent,
+  ArrowRight,
+  Menu,
+  Utensils,
+  BedDouble,
+  Car,
+  ChevronRight,
+  X,
+  Phone,
+  MessageCircle,
+  PlayCircle,
+  Share2
 } from 'lucide-react';
 
 const destinations = [
@@ -13,8 +32,7 @@ const destinations = [
     category: 'Sunset & Camping',
     description:
       'Nikmati panorama matahari terbenam, padang rumput, dan pengalaman berkemah di pesisir Pulau Hiri.',
-    image:
-      'https://images.unsplash.com/photo-1473116763249-2faaef81ccda?w=900',
+    image: tomajikoImages.destinations.baruMaAdu,
     icon: <Tent size={20} />
   },
   {
@@ -22,32 +40,36 @@ const destinations = [
     category: 'Geowisata',
     description:
       'Keunikan formasi batu berlubang alami akibat proses abrasi laut yang menjadi daya tarik fotografi.',
-    image:
-      'https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900',
+    image: tomajikoImages.destinations.batuBalubang,
     icon: <Waves size={20} />
   }
 ];
+
 
 const features = [
   {
     icon: <Tent />,
     title: 'Camping Ground',
-    text: 'Area perkemahan dengan panorama laut.'
+    image: tomajikoImages.activities.camping,
+    text: 'Nikmati pengalaman berkemah di kawasan pesisir dengan panorama laut, suasana alam terbuka, dan keindahan matahari terbenam.'
   },
   {
     icon: <BedDouble />,
-    title: 'Homestay',
-    text: 'Pengalaman menginap bersama masyarakat.'
+    title: 'Homestay Lokal',
+    image: tomajikoImages.activities.community,
+    text: 'Rasakan pengalaman menginap bersama masyarakat lokal. Ketersediaan tempat menginap masih terbatas dan perlu dikonfirmasi sebelum kunjungan.'
   },
   {
     icon: <Utensils />,
     title: 'Kuliner Lokal',
-    text: 'Nikmati sajian khas masyarakat setempat.'
+    image: tomajikoImages.activities.culinary,
+    text: 'Nikmati sajian kuliner khas masyarakat setempat yang dapat disiapkan berdasarkan pesanan.'
   },
   {
     icon: <Car />,
-    title: 'Akses Wisata',
-    text: 'Informasi perjalanan dan transportasi.'
+    title: 'Akses dan Info Wisata',
+    image: tomajikoImages.activities.panorama,
+    text: 'Dapatkan informasi perjalanan menuju Pulau Hiri, transportasi lokal, serta panduan kunjungan ke destinasi wisata Tomajiko.'
   }
 ];
 
@@ -283,32 +305,37 @@ if (showAdmin) {
         </section>
 
         {/* PAKET WISATA */}
-        <section className="experience section" id="paket">
-          <div className="experience-content">
-            <span className="section-label">
-              YOUR EXPERIENCE
-            </span>
+<section className="experience section" id="paket">
+  <div className="experience-content">
+    <span className="section-label">
+      YOUR EXPERIENCE
+    </span>
 
-            <h2>
-              Lebih dari Sekadar
-              <br />
-              Perjalanan Wisata
-            </h2>
+    <h2>
+      Lebih dari Sekadar
+      <br />
+      Perjalanan Wisata
+    </h2>
 
-            <p>
-              Nikmati pengalaman camping, menikmati sunset,
-              fotografi alam, dan menjelajahi keunikan
-              pesisir Tomajiko.
-            </p>
+    <p>
+      Nikmati pengalaman camping, menikmati sunset,
+      fotografi alam, dan menjelajahi keunikan
+      pesisir Tomajiko.
+    </p>
 
-            <a href="#kontak" className="primary-button">
-              Rencanakan Kunjungan
-              <ArrowRight size={18} />
-            </a>
-          </div>
+    <a href="#kontak" className="primary-button">
+      Rencanakan Kunjungan
+      <ArrowRight size={18} />
+    </a>
+  </div>
 
-          <div className="experience-image"></div>
-        </section>
+  <div className="experience-image">
+    <img
+      src={tomajikoImages.activities.panorama}
+      alt="Panorama Pulau Hiri dan Gunung Gamalama"
+    />
+  </div>
+</section>
 
         {/* FASILITAS */}
         <section className="facilities section" id="fasilitas">
@@ -321,47 +348,93 @@ if (showAdmin) {
             </div>
           </div>
 
-          <div className="feature-grid">
-            {features.map((item) => (
-              <div className="feature-card" key={item.title}>
-                <div className="feature-icon">
-                  {item.icon}
-                </div>
+<div className="feature-grid">
+  {features.map((item) => (
+    <div className="feature-card" key={item.title}>
+      <div className="feature-icon">
+        {item.icon}
+      </div>
 
-                <h3>{item.title}</h3>
-                <p>{item.text}</p>
-              </div>
-            ))}
-          </div>
-        </section>
+      <h3>{item.title}</h3>
 
-        {/* KONTAK DAN LOKASI */}
-        <section className="contact-section" id="kontak">
-          <span className="section-label">
-            LET'S EXPLORE TOMAJIKO
-          </span>
+      <img
+        src={item.image}
+        alt={item.title}
+        className="feature-image"
+      />
 
-          <h2>
-            Petualangan Anda
-            <br />
-            Dimulai dari Sini.
-          </h2>
+      <p>{item.text}</p>
+    </div>
+  ))}
+</div>
+</section>
+       
+{/* KONTAK DAN LOKASI */}
+<section className="contact-section" id="kontak">
+  <span className="section-label">
+    LET'S EXPLORE TOMAJIKO
+  </span>
 
-          <p>
-            Hubungi pengelola untuk informasi kunjungan
-            dan paket wisata.
-          </p>
+  <h2>
+    Petualangan Anda
+    <br />
+    Dimulai dari Sini.
+  </h2>
 
-          <a
-            href="https://www.google.com/maps/search/?api=1&query=Tomajiko+Pulau+Hiri+Ternate"
-            target="_blank"
-            rel="noreferrer"
-            className="primary-button"
-          >
-            <MapPin size={18} />
-            Lihat Lokasi
-          </a>
-        </section>
+  <p>
+    Rencanakan kunjungan dan nikmati pengalaman wisata
+    alam bersama masyarakat Kampung Wisata TOMAJIKO.
+  </p>
+
+  <div className="contact-manager">
+    <span className="manager-label">PENGELOLA WISATA</span>
+    <h3>Mr. Yadi</h3>
+    <p>Pengelola Kampung Wisata TOMAJIKO</p>
+  </div>
+
+  <div className="contact-actions">
+    <a
+      href="https://wa.me/6285804645866"
+      target="_blank"
+      rel="noreferrer"
+      className="contact-link whatsapp"
+    >
+      <MessageCircle size={19} />
+      WhatsApp Pengelola
+    </a>
+
+    <a
+      href="https://www.facebook.com/profile.php?id=61560821818658"
+      target="_blank"
+      rel="noreferrer"
+      className="contact-link facebook"
+    >
+     <Share2 size={20} />
+      Facebook
+    </a>
+
+    <a
+      href="https://www.youtube.com/@wisatatomajiko"
+      target="_blank"
+      rel="noreferrer"
+      className="contact-link youtube"
+    >
+    <PlayCircle size={20} />
+      YouTube
+    </a>
+  </div>
+
+  <a
+    href="https://www.google.com/maps/search/?api=1&query=Tomajiko+Pulau+Hiri+Ternate"
+    target="_blank"
+    rel="noreferrer"
+    className="primary-button"
+  >
+    <MapPin size={18} />
+    Lihat Lokasi TOMAJIKO
+  </a>
+</section>
+
       </main>
 
       {/* FOOTER */}

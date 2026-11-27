@@ -108,7 +108,7 @@ a {
   color: white;
   background:
     linear-gradient(90deg, #062b3de8 0%, #062b3d9c 45%, #062b3d08 100%),
-    url('/images/tomajiko-hero.png') center 43% / cover no-repeat,
+    url('/images/hero.jpg') center 43% / cover no-repeat,
     linear-gradient(120deg, #064b66, #e9a34a);
 }
 
@@ -371,9 +371,19 @@ a {
 .experience-image {
   min-height: 390px;
   border-radius: 10px;
-  background:
-    url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000')
-    center / cover;
+  background-image: url('/images/panorama-hiri-gamalama.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.experience-image img {
+  width: 100%;
+  height: 100%;
+  min-height: 390px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
 }
 
 .feature-grid {
@@ -928,5 +938,176 @@ html {
 
   .profile-location-card {
     min-width: 215px;
+  }
+}
+.feature-image {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin: 12px 0;
+  display: block;
+}
+
+.feature-card {
+  overflow: hidden;
+}
+
+.feature-card h3 {
+  margin-bottom: 8px;
+}
+/* KONTAK PENGELOLA DAN MEDIA SOSIAL */
+.contact-info {
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.contact-manager {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.contact-manager svg {
+  color: #f0a02f;
+  font-size: 20px;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.social-link svg {
+  font-size: 20px;
+}
+
+.social-link:hover {
+  transform: translateY(-4px);
+  opacity: 0.85;
+}
+
+.whatsapp {
+  background: #25D366;
+}
+
+.facebook {
+  background: #1877F2;
+}
+
+.youtube {
+  background: #FF0000;
+}
+
+@media (max-width: 600px) {
+  .social-links {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .social-link {
+    width: 200px;
+    justify-content: center;
+  }
+}
+
+.contact-manager {
+  margin: 30px auto 24px;
+  text-align: center;
+}
+
+.manager-label {
+  display: block;
+  color: #e39a3b;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+}
+
+.contact-manager h3 {
+  color: #173f50;
+  font-size: 26px;
+  margin: 5px 0;
+}
+
+.contact-manager p {
+  margin: 5px 0;
+}
+
+.contact-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 0;
+}
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 19px;
+  border: 1px solid #dce7e9;
+  border-radius: 8px;
+  color: #173f50;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.contact-link:hover {
+  transform: translateY(-3px);
+  background: #f2f7f5;
+  border-color: #e39a3b;
+}
+
+.contact-link.whatsapp {
+  background: #e9f5eb;
+  border-color: #c7e5cc;
+}
+
+.contact-link.facebook {
+  background: #edf3fa;
+}
+
+.contact-link.youtube {
+  background: #fff0ed;
+}
+
+@media (max-width: 600px) {
+  .contact-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .contact-link {
+    width: 100%;
+    box-sizing: border-box;
   }
 }
