@@ -1111,3 +1111,17 @@ html {
     box-sizing: border-box;
   }
 }
+/* Merapikan posisi label Pengelola Wisata */
+.contact-section .section-label {
+  display: block;
+  width: 100%;
+  text-align: center;
+  margin: 0 auto 18px;
+}
+
+/* Memastikan nama pengelola berada di tengah */
+.contact-section h3 {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+}

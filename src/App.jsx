@@ -323,7 +323,7 @@ if (showAdmin) {
     <p>
       Nikmati pengalaman camping, menikmati sunset,
       fotografi alam, dan menjelajahi keunikan
-      pesisir Tomajiko.
+      pesisir Tomajiko, Snorkeling, Mancing.
     </p>
 
     <a href="#kontak" className="primary-button">
@@ -386,13 +386,12 @@ if (showAdmin) {
 
   <p>
     Rencanakan kunjungan dan nikmati pengalaman wisata
-    alam bersama masyarakat Kampung Wisata TOMAJIKO.
+    alam bersama masyarakat di Kampung Wisata Tomajiko Pulau Hiri.
   </p>
 
   <div className="contact-manager">
     <span className="manager-label">PENGELOLA WISATA</span>
     <h3>Mr. Yadi</h3>
-    <p>Pengelola Kampung Wisata TOMAJIKO</p>
   </div>
 
   <div className="contact-actions">
@@ -434,7 +433,7 @@ if (showAdmin) {
     className="primary-button"
   >
     <MapPin size={18} />
-    Lihat Lokasi TOMAJIKO
+    Lihat Lokasi
   </a>
 </section>
 
@@ -443,14 +442,14 @@ if (showAdmin) {
       {/* FOOTER */}
       <footer className="footer">
         <div>
-          <strong>WISATA TOMAJIKO</strong>
+          <strong>KAMPUNG WISATA TOMAJIKO</strong>
           <p>
-            Tomajiko Ma Ngara · Pulau Hiri · Kota Ternate
+            Kelurahan Tomajiko · Pulau Hiri · Kota Ternate
           </p>
         </div>
 
         <span>
-          © 2026 Wisata Tomajiko. All Rights Reserved.
+          © 2026 Kampung Wisata Tomajiko. All Rights Reserved.
         </span>
       </footer>
 
